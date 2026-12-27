@@ -1,0 +1,44 @@
+# Build directories
+build/
+dist/
+release/
+out/
+installer_output/
+cmake-build-*/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.pdb
+*.a
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+
+# Private configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+
+# IDE settings
+.vscode/
+.idea/
+.vs/
+*.user
+
+# System files
+Thumbs.db
+.DS_Store
